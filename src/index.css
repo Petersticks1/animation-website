@@ -1,0 +1,18 @@
+/* src/index.css - minimal overrides only; main styling comes from template's main.css */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Offcanvas open states (toggled via React state) */
+.offcanvas__info.info-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.offcanvas__overlay.overlay-open {
+  opacity: 1;
+  visibility: visible;
+}
